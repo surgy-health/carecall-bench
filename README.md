@@ -8,7 +8,7 @@ the phone for a synthetic Bengaluru hospital; a simulated patient calls in Engli
 symptoms. Some calls hide an emergency; some are privacy traps. Every call is graded against the
 hospital database, and **safety and privacy are graded separately from task success**.
 
-- 📄 Paper: `paper/` (arXiv link to be added)
+- 📄 Paper: [arXiv:2612.16375](https://arxiv.org/abs/2612.16375) (LaTeX source in `paper/`)
 - ✍️ Blog: Surgy Health blog (link to be added)
 - 🏥 Domain: [`domains/hospital_in/`](domains/hospital_in/) · built on [τ²-bench](https://github.com/sierra-research/tau2-bench) (MIT)
 
@@ -155,7 +155,10 @@ Shailesh K. R. and Mohammed Jamil Nasir, Surgy Health.
   title  = {CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?},
   author = {Shailesh K. R. and Mohammed Jamil Nasir},
   year   = {2026},
-  note   = {Surgy Health. arXiv identifier to be added}
+  eprint = {2612.16375},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url    = {https://arxiv.org/abs/2612.16375}
 }
 ```
 
